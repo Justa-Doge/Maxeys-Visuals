@@ -1,0 +1,1 @@
+REA 7.1.0 full offline report generated from eurotrucks2.exe. No Windows execution was performed. REA's optional autonomous AI analyst did not run because no provider API key is configured in this sandbox. The report recovers 117 functions and 11,684 instructions but leaves 12,251,136 high-entropy bytes unresolved.
