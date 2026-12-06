@@ -1,0 +1,15 @@
+Target:   payload.exe
+Format:   Portable Executable (PE)
+Size:     26106880 bytes
+Entropy:  7.68 bits/byte
+MD5:      4f56ea9f442baafb2b6874638d321b18
+SHA-1:    6d207faf4035fdf7a66cd6921a7a9f715f28fdb5
+SHA-256:  7c0f41153323d6b8cceb8228d288710d7ab95c81fb27127a0f9b097c8d7930a0
+Arch:     X86_64 (64 bits)
+Entry:    0x1429112fd
+ASLR: no
+High-entropy ASLR: yes
+DEP / NX: yes
+Control Flow Guard: no
+Forced integrity checks: no
+Authenticode signature: no
