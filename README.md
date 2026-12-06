@@ -1,5 +1,8 @@
 # Maxeys Visuals download analysis
 
+> [!CAUTION]
+> **Potentially unsafe executable.** This repository documents an incomplete static security analysis of an untrusted executable. Its safety has not been established, and malware detections have been reported. Do not run the executable or bypass antivirus warnings. This material is intended for security research only; executing it could put your device, accounts, and data at risk.
+
 The endpoint returned a ZIP named MV 2.7.1 version-a6be0dc9d0dd480e.zip containing eurotrucks2.exe. Nothing has been executed. Findings are based on static inspection.
 
 URL: https://maxeysvisuals.net/api/shaders/download
