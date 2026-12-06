@@ -1,0 +1,470 @@
+{
+  "coverage": {
+    "functions": 117,
+    "instructions": 11684,
+    "opaque_bytes": 12251136,
+    "strings": 50000,
+    "truncated": false
+  },
+  "items": [
+    {
+      "address": null,
+      "confidence": "high",
+      "detail": "",
+      "id": "ev_2cef2f7234d64511",
+      "kind": "capability",
+      "subject": "Process execution"
+    },
+    {
+      "address": 1563394,
+      "confidence": "high",
+      "detail": "Windows path",
+      "id": "ev_687869c1b7ccc2c4",
+      "kind": "indicator",
+      "subject": "H:\\fA"
+    },
+    {
+      "address": 2094481,
+      "confidence": "high",
+      "detail": "Windows path",
+      "id": "ev_e53c2867b4fdf51a",
+      "kind": "indicator",
+      "subject": "\\\\\tL3"
+    },
+    {
+      "address": 3921675,
+      "confidence": "high",
+      "detail": "Windows path",
+      "id": "ev_e6985c4151f84890",
+      "kind": "indicator",
+      "subject": "\\\\%fB"
+    },
+    {
+      "address": 4702697,
+      "confidence": "high",
+      "detail": "Windows path",
+      "id": "ev_4f9a5e1365eaa7c8",
+      "kind": "indicator",
+      "subject": "\\\\pf3"
+    },
+    {
+      "address": 8007693,
+      "confidence": "high",
+      "detail": "Windows path",
+      "id": "ev_71c3e373db3ae939",
+      "kind": "indicator",
+      "subject": "\\\\ L3"
+    },
+    {
+      "address": 10865659,
+      "confidence": "high",
+      "detail": "Windows path",
+      "id": "ev_9af9a32265636d3b",
+      "kind": "indicator",
+      "subject": "\\\\P=O"
+    },
+    {
+      "address": 14665293,
+      "confidence": "high",
+      "detail": "Windows path",
+      "id": "ev_1a01dbd4fb9cc8db",
+      "kind": "indicator",
+      "subject": "iRB:\\U}B"
+    },
+    {
+      "address": 14767206,
+      "confidence": "high",
+      "detail": "Windows path",
+      "id": "ev_498d076934004af7",
+      "kind": "indicator",
+      "subject": "\\\\|b\\"
+    },
+    {
+      "address": 14892807,
+      "confidence": "high",
+      "detail": "Windows path",
+      "id": "ev_ebfac0a019ec417c",
+      "kind": "indicator",
+      "subject": ">k:\\Q"
+    },
+    {
+      "address": 15001015,
+      "confidence": "high",
+      "detail": "Windows path",
+      "id": "ev_7a49c46689aadf38",
+      "kind": "indicator",
+      "subject": "%\\hYS"
+    },
+    {
+      "address": 15218047,
+      "confidence": "high",
+      "detail": "Windows path",
+      "id": "ev_748bfcb82ec6e6e3",
+      "kind": "indicator",
+      "subject": "xC:\\3IYc"
+    },
+    {
+      "address": 16688882,
+      "confidence": "high",
+      "detail": "Windows path",
+      "id": "ev_927afee76b8323d0",
+      "kind": "indicator",
+      "subject": "%\\pFd"
+    },
+    {
+      "address": 17787034,
+      "confidence": "high",
+      "detail": "Windows path",
+      "id": "ev_bdcf53f10001d929",
+      "kind": "indicator",
+      "subject": "I:\\M43"
+    },
+    {
+      "address": 17916516,
+      "confidence": "high",
+      "detail": "Windows path",
+      "id": "ev_a150ab34ce9ed2a2",
+      "kind": "indicator",
+      "subject": "\\\\gxH2"
+    },
+    {
+      "address": 18616116,
+      "confidence": "high",
+      "detail": "Windows path",
+      "id": "ev_b595350a0373aa4f",
+      "kind": "indicator",
+      "subject": "3y:\\g"
+    },
+    {
+      "address": 19215401,
+      "confidence": "high",
+      "detail": "Windows path",
+      "id": "ev_2d85f36f5bd69ca8",
+      "kind": "indicator",
+      "subject": "\\\\>c@"
+    },
+    {
+      "address": 20122413,
+      "confidence": "high",
+      "detail": "Windows path",
+      "id": "ev_af2a27e50ca2bde0",
+      "kind": "indicator",
+      "subject": "cM:\\H"
+    },
+    {
+      "address": 20561693,
+      "confidence": "high",
+      "detail": "Windows path",
+      "id": "ev_06879e6026e72c6c",
+      "kind": "indicator",
+      "subject": "\t6c:\\"
+    },
+    {
+      "address": 20975617,
+      "confidence": "high",
+      "detail": "Windows path",
+      "id": "ev_848c4326bfe8ca9d",
+      "kind": "indicator",
+      "subject": "/&6o:\\c"
+    },
+    {
+      "address": 21083393,
+      "confidence": "high",
+      "detail": "Windows path",
+      "id": "ev_27ecef752576a0b7",
+      "kind": "indicator",
+      "subject": "Rk:\\Y"
+    },
+    {
+      "address": 21784624,
+      "confidence": "high",
+      "detail": "Email address",
+      "id": "ev_6a196e4ee82f6af2",
+      "kind": "indicator",
+      "subject": "h@t.qX"
+    },
+    {
+      "address": null,
+      "confidence": "medium",
+      "detail": "anti-analysis/packer/upx",
+      "id": "ev_54fb48b3358eb4e7",
+      "kind": "rule",
+      "subject": "packed with UPX"
+    },
+    {
+      "address": null,
+      "confidence": "medium",
+      "detail": "c2/shell",
+      "id": "ev_a74ca1bd150b6c67",
+      "kind": "rule",
+      "subject": "execute shell command"
+    },
+    {
+      "address": null,
+      "confidence": "medium",
+      "detail": "host-interaction/process/create",
+      "id": "ev_351960cde874160d",
+      "kind": "rule",
+      "subject": "create process"
+    },
+    {
+      "address": null,
+      "confidence": "medium",
+      "detail": "collection/keylogging",
+      "id": "ev_48273e07373c243f",
+      "kind": "rule",
+      "subject": "log keystrokes"
+    },
+    {
+      "address": null,
+      "confidence": "medium",
+      "detail": "executable/pe",
+      "id": "ev_a71dbace42b54823",
+      "kind": "rule",
+      "subject": "MZ header"
+    },
+    {
+      "address": 5385752608,
+      "confidence": "medium",
+      "detail": "CWE-78 high",
+      "id": "ev_1c64adb08aeff574",
+      "kind": "vulnerability",
+      "subject": "process execution sink"
+    },
+    {
+      "address": 5385752800,
+      "confidence": "medium",
+      "detail": "CWE-190 low",
+      "id": "ev_bc03a6af924ce409",
+      "kind": "vulnerability",
+      "subject": "unchecked allocation size"
+    },
+    {
+      "address": 5385752944,
+      "confidence": "medium",
+      "detail": "CWE-242 critical",
+      "id": "ev_227107edcd1bcf1a",
+      "kind": "vulnerability",
+      "subject": "use of gets"
+    },
+    {
+      "address": 5385752944,
+      "confidence": "medium",
+      "detail": "CWE-78 high",
+      "id": "ev_246bb9a736a17b62",
+      "kind": "vulnerability",
+      "subject": "command execution sink"
+    },
+    {
+      "address": 5411771133,
+      "confidence": "high",
+      "detail": "2 instructions",
+      "id": "ev_03763c924103f707",
+      "kind": "function",
+      "subject": "entry"
+    },
+    {
+      "address": null,
+      "confidence": "medium",
+      "detail": "",
+      "id": "ev_f5211ad5b146b4ee",
+      "kind": "component",
+      "subject": ".\\./KErNel32"
+    },
+    {
+      "address": null,
+      "confidence": "medium",
+      "detail": "",
+      "id": "ev_1ec0659fd0e8cc58",
+      "kind": "component",
+      "subject": ".\\uSer32"
+    },
+    {
+      "address": null,
+      "confidence": "medium",
+      "detail": "",
+      "id": "ev_a028441d8b296519",
+      "kind": "component",
+      "subject": "./sHeLL32"
+    },
+    {
+      "address": null,
+      "confidence": "medium",
+      "detail": "",
+      "id": "ev_ee07bde0d2af42d5",
+      "kind": "component",
+      "subject": ".\\mSVCP140"
+    },
+    {
+      "address": null,
+      "confidence": "medium",
+      "detail": "",
+      "id": "ev_9e12b91cb00ab4fa",
+      "kind": "component",
+      "subject": "././d3D11"
+    },
+    {
+      "address": null,
+      "confidence": "medium",
+      "detail": "",
+      "id": "ev_7bf87d1c74a49a99",
+      "kind": "component",
+      "subject": ".\\.\\D3dCOmpIlER_47"
+    },
+    {
+      "address": null,
+      "confidence": "medium",
+      "detail": "",
+      "id": "ev_1731400d75bc35a6",
+      "kind": "component",
+      "subject": "./.\\dXgI"
+    },
+    {
+      "address": null,
+      "confidence": "medium",
+      "detail": "",
+      "id": "ev_e4f66149a566fbd9",
+      "kind": "component",
+      "subject": ".\\./dWMapi"
+    },
+    {
+      "address": null,
+      "confidence": "medium",
+      "detail": "",
+      "id": "ev_ac22f964a7889419",
+      "kind": "component",
+      "subject": "./.\\AvRT"
+    },
+    {
+      "address": null,
+      "confidence": "medium",
+      "detail": "",
+      "id": "ev_2ff7c587e62ebcba",
+      "kind": "component",
+      "subject": "./pdH"
+    },
+    {
+      "address": null,
+      "confidence": "medium",
+      "detail": "",
+      "id": "ev_0805336d99c3ea85",
+      "kind": "component",
+      "subject": "./iMM32"
+    },
+    {
+      "address": null,
+      "confidence": "medium",
+      "detail": "",
+      "id": "ev_b4fd13a76368d231",
+      "kind": "component",
+      "subject": "././VcrunTiMe140_1"
+    },
+    {
+      "address": null,
+      "confidence": "medium",
+      "detail": "",
+      "id": "ev_a4f255dcfd9a1278",
+      "kind": "component",
+      "subject": "././VCrUNtiME140"
+    },
+    {
+      "address": null,
+      "confidence": "medium",
+      "detail": "",
+      "id": "ev_ccbeed008b7a2ed9",
+      "kind": "component",
+      "subject": "apI-mS-wIN-Crt-STDio-l1-1-0"
+    },
+    {
+      "address": null,
+      "confidence": "medium",
+      "detail": "",
+      "id": "ev_f2e06dd6f1985c67",
+      "kind": "component",
+      "subject": "api-MS-wIn-crt-hEaP-L1-1-0"
+    },
+    {
+      "address": null,
+      "confidence": "medium",
+      "detail": "",
+      "id": "ev_cdada2378e825074",
+      "kind": "component",
+      "subject": "aPi-MS-wIN-CRt-sTRing-l1-1-0"
+    },
+    {
+      "address": null,
+      "confidence": "medium",
+      "detail": "",
+      "id": "ev_bb6f6db18d1de5de",
+      "kind": "component",
+      "subject": "Api-Ms-Win-crT-timE-L1-1-0"
+    },
+    {
+      "address": null,
+      "confidence": "medium",
+      "detail": "",
+      "id": "ev_b3240fc2f63a06f8",
+      "kind": "component",
+      "subject": "aPI-ms-wIN-CRt-RUnTime-l1-1-0"
+    },
+    {
+      "address": null,
+      "confidence": "medium",
+      "detail": "",
+      "id": "ev_3528092c7e295007",
+      "kind": "component",
+      "subject": "API-MS-wIn-crt-FiLeSySTEm-L1-1-0"
+    },
+    {
+      "address": null,
+      "confidence": "medium",
+      "detail": "",
+      "id": "ev_1a945e440f6afadd",
+      "kind": "component",
+      "subject": "API-mS-WiN-Crt-COnVerT-L1-1-0"
+    },
+    {
+      "address": null,
+      "confidence": "medium",
+      "detail": "",
+      "id": "ev_da6bcb842f8d0782",
+      "kind": "component",
+      "subject": "APi-MS-wIn-crt-utilITy-L1-1-0"
+    },
+    {
+      "address": null,
+      "confidence": "medium",
+      "detail": "",
+      "id": "ev_a10b02ad9d1b422f",
+      "kind": "component",
+      "subject": "APi-mS-win-crt-lOCAle-L1-1-0"
+    },
+    {
+      "address": null,
+      "confidence": "medium",
+      "detail": "",
+      "id": "ev_c31b980bffd52766",
+      "kind": "component",
+      "subject": "apI-Ms-win-crT-mATh-l1-1-0"
+    },
+    {
+      "address": null,
+      "confidence": "medium",
+      "detail": "",
+      "id": "ev_5de02c32f07fb127",
+      "kind": "component",
+      "subject": "KERNEL32.dll"
+    }
+  ],
+  "schema_version": 1,
+  "target": {
+    "format": "Portable Executable (PE)",
+    "name": "payload.exe",
+    "sha256": "7c0f41153323d6b8cceb8228d288710d7ab95c81fb27127a0f9b097c8d7930a0",
+    "size": 26106880
+  },
+  "tool_version": "7.1.0",
+  "unknowns": [
+    "12251136 bytes are high-entropy (encrypted or compressed) and were not decrypted."
+  ]
+}

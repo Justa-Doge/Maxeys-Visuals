@@ -17,3 +17,13 @@ Imports include ShellExecuteW, GetKeyState, GetTickCount64, D3D11CreateDeviceAnd
 Most readable strings were not recovered. No common packer marker strings UPX!, VMProtect, Themida, WinLicense, or ASPack were found. That does not rule out packing.
 
 Assessment is incomplete. REA analysis and antivirus scanning have not completed. Treat the executable as untrusted and do not run it on a regular computer.
+
+## REA static report (v7.1.0)
+
+REA analyzed the exact executable hash above without executing it. Its full readable report is in [REA-report.md](REA-report.md), with a PDF and machine-readable summary/evidence alongside it.
+
+REA recovered 117 functions and 11,684 instructions, but says 12,251,136 bytes (about 46.9% of the file) remain high-entropy and were not decrypted. Its report infers packing or encryption. It also flags rules for UPX packing, shell execution, process creation, and key logging. These are rule matches, not confirmed behaviors. The UPX match is especially uncertain because the earlier string check did not find the UPX marker.
+
+The confirmed import table contains ShellExecuteW and GetKeyState. These APIs provide the ability to launch a program and inspect keyboard state, but imports alone do not show they are used maliciously. REA also generated vulnerability labels including gets and command execution attached to GetSystemTimeAsFileTime. Those labels do not match the actual import table and appear to be false positives. Treat the vulnerability section as unverified.
+
+REA's readable strings and indicators are mostly random-looking fragments, not useful hostnames or file paths. Its static output does not identify the author or establish what the program does at runtime. No antivirus verdict is included.
