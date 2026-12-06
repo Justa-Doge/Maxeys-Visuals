@@ -1,0 +1,10 @@
+Additional offline checks
+
+ZIP integrity: passed. The archive contains one file, eurotrucks2.exe. Extracted file SHA-256 matches the standalone file.
+EXE format: PE32+ x86-64 Windows console image.
+Authenticode: no certificate table present.
+Resources: one small numeric resource (type 0x18, id 1, language 0x0409), 0x17d bytes.
+REA region scan: repeatedly identifies 12 KiB blocks as encrypted and a larger 11.6 MiB region as encrypted. The tool classifies by entropy and does not decrypt these blocks.
+Packer checks: no common UPX/VMProtect/Themida/WinLicense/ASPack marker strings observed. This does not rule out a custom packer.
+No public hash reputation results appeared in web search. No sample upload or Windows execution was performed.
+Verdict: suspicious packed/obfuscated executable. Family and runtime behavior remain undetermined.
