@@ -27,3 +27,9 @@ REA recovered 117 functions and 11,684 instructions, but says 12,251,136 bytes (
 The confirmed import table contains ShellExecuteW and GetKeyState. These APIs provide the ability to launch a program and inspect keyboard state, but imports alone do not show they are used maliciously. REA also generated vulnerability labels including gets and command execution attached to GetSystemTimeAsFileTime. Those labels do not match the actual import table and appear to be false positives. Treat the vulnerability section as unverified.
 
 REA's readable strings and indicators are mostly random-looking fragments, not useful hostnames or file paths. Its static output does not identify the author or establish what the program does at runtime. No antivirus verdict is included.
+
+## Additional REA scans
+
+REA's `decrypt` command reported 7,380 candidate single-byte-decoded strings. They are mostly short random-looking fragments, often decoded with a one-byte key of `0x1`. A review of the output found no clear URLs, credentials, hostnames, or meaningful commands. These are heuristic candidates rather than confirmed hidden strings.
+
+REA's `crypto` command found no recognized cryptographic constants. This does not rule out encryption or compression. The emulator-driven `unpack` command did not finish within several minutes and was stopped before it produced recovered regions.
